@@ -7,6 +7,7 @@ export const CRATES = [
 /** GitHub repositories (org/repo format) */
 export const GITHUB_REPOS = [
     'TheJanusStream/symbios-overlands',
+    'TheJanusStream/symbios-robot-lab',
     'TheJanusStream/symbios-genetics',
     'TheJanusStream/symbios',
     'TheJanusStream/symbios-turtle-3d',
@@ -28,15 +29,17 @@ export const GITHUB_REPOS = [
 ] as const;
 
 /** Application-layer project names */
-export const APP_NAMES = ['symbios-overlands'] as const;
+export const APP_NAMES = ['symbios-overlands', 'symbios-robot-lab'] as const;
 
 /** Bevy-layer crate names */
 export const BEVY_NAMES = ['bevy_symbios_texture', 'bevy_symbios', 'bevy_symbios_multiuser', 'bevy_symbios_ground', 'bevy_symbios_shape', 'bevy_symbios_audio', 'bevy_symbios_avatar'] as const;
 
 /** Dependency topology derived from Cargo.toml analysis */
 export const DEPENDENCY_MAP: Record<string, string[]> = {
-    // App → Bevy + Agnostic layers
+    // Apps → Bevy + Agnostic layers
     'symbios-overlands': ['bevy_symbios_texture', "bevy_symbios_multiuser", "symbios-ground", "bevy_symbios_ground", "bevy_symbios", "symbios", "symbios-turtle-3d", "symbios-shape", "bevy_symbios_shape", "bevy_symbios_audio", 'symbios-tensor', 'bevy_symbios_avatar', 'symbios-avatar'],
+    // The lab's web build; bevy_symbios serves only the desktop build's .lsys hot-loader
+    'symbios-robot-lab': ['bevy_symbios_ground', 'symbios', 'symbios-robot', 'symbios-neat', 'symbios-genetics'],
     // Bevy → Agnostic layer
     'bevy_symbios': ['symbios', 'symbios-turtle-3d', 'bevy_symbios_texture'],
     'bevy_symbios_texture': ['symbios-texture', 'symbios-genetics'],
@@ -45,6 +48,7 @@ export const DEPENDENCY_MAP: Record<string, string[]> = {
     'bevy_symbios_audio': ['symbios-audio', 'symbios-genetics'],
     'bevy_symbios_avatar': ['symbios-avatar'],
     // Agnostic intra-layer
+    'symbios-robot': ['symbios'],
     'symbios-shape': ['symbios-genetics'],
     'symbios-tensor': ['symbios-ground'],
     'symbios-neat': ['symbios-genetics'],

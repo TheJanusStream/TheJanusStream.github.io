@@ -1,12 +1,13 @@
 <script lang="ts">
 	import ExhibitCarousel from '$lib/components/ExhibitCarousel.svelte';
 	import OverlandsExhibit from '$lib/components/OverlandsExhibit.svelte';
+	import RobotLabExhibit from '$lib/components/RobotLabExhibit.svelte';
 	import SymbiosPipeline from '$lib/components/SymbiosPipeline.svelte';
     import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
 
-	const exhibitLabels = ['Overlands', 'Symbios'];
+	const exhibitLabels = ['Overlands', 'Robot Lab', 'Symbios'];
 
 	const description =
 		"A free and open creative virtual world in your web browser. Build your own world, then walk into your friends'. Sign in with your Bluesky account.";
@@ -45,6 +46,8 @@
 		{#snippet children(current)}
 			{#if current === 0}
 				<OverlandsExhibit />
+			{:else if current === 1}
+				<RobotLabExhibit />
 			{:else}
 				<SymbiosPipeline cratesData={data.crates} githubData={data.github} />
 			{/if}

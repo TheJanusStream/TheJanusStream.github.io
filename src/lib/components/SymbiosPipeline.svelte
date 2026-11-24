@@ -201,7 +201,8 @@
     }
 
     const canvasApps = [
-        { slug: 'TheJanusStream/symbios-overlands', name: 'symbios-overlands', fallbackDesc: "A free and open creative virtual world. Build yours, then walk into your friends'.", appUrl: 'https://thejanusstream.github.io/symbios-overlands', image: '/overlands.webp' }
+        { slug: 'TheJanusStream/symbios-overlands', name: 'symbios-overlands', fallbackDesc: "A free and open creative virtual world. Build yours, then walk into your friends'.", appUrl: 'https://thejanusstream.github.io/symbios-overlands', image: '/overlands.webp' },
+        { slug: 'TheJanusStream/symbios-robot-lab', name: 'symbios-robot-lab', fallbackDesc: 'Robots that evolve their own bodies and brains, and learn to walk.', appUrl: 'https://thejanusstream.github.io/symbios-robot-lab', image: '/robot-lab.webp' }
     ];
 
     const getRepo = (slug: string) => githubData?.[slug] ?? null;
@@ -368,8 +369,8 @@
 
                 <!-- Layer 3 (top): Applications -->
                 <div>
-                    <h3 class="text-lg text-janus-slate border-b border-janus-slate pb-2 mb-4">3. Interactive Canvas (as WASM)</h3>
-                    <div class="grid grid-cols-1 gap-4">
+                    <h3 class="text-lg text-janus-slate border-b border-janus-slate pb-2 mb-4">3. Interactive Canvases (as WASM)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {#each canvasApps as app (app.slug)}
                             {@const gh = getRepo(app.slug)}
                             <div bind:this={cardEls[app.name]}
