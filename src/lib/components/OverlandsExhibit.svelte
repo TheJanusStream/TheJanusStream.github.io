@@ -283,7 +283,8 @@
 				>
 			</div>
 			<p class="mt-3 font-sans text-sm text-gray-400">
-				Runs in your web browser. Sign in with the Bluesky account you already have.
+				Runs in your web browser. Visit any world without an account, or sign in with the Bluesky
+				account you already have.
 			</p>
 		</div>
 	</div>
