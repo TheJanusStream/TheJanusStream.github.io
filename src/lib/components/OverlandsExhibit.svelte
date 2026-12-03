@@ -209,6 +209,36 @@
 			text: 'A city on a slope above a lake, its streets laid along the lie of the land: a neon downtown round the waterfront and a twisted glass spire in the bay.'
 		}
 	];
+
+	/**
+	 * What will never cost money, and how the game is made: the same promises
+	 * as the README's "What stays free, and how it is made" (Overlands #1965,
+	 * website #11). Change them there and here together.
+	 */
+	const keptFree = [
+		'Signing in, with the Bluesky account you already have or any account on the same open network.',
+		'Visiting any world, with or without an account, and meeting the people in it once you sign in.',
+		'Making, changing and saving your world and your avatar, and everything you make, which lives in your own account and goes where your account goes.',
+		'The built-in catalogue.',
+		'The safety tools: muting now, and any blocking or reporting added later.',
+		'The accessibility settings, such as the interface size.',
+		'The source code, under open licences, with the right to run your own copy and your own relay.'
+	];
+
+	const making = [
+		{
+			title: 'The world grows from rules.',
+			text: "Every landscape, building, plant, texture, sound and body is grown on your own computer from a recipe: shape grammars, L-systems, erosion, tensor fields and synthesisers. No generative AI model makes the app's images, shapes or sounds. Pictures and sounds an owner links from other websites are that owner's choice."
+		},
+		{
+			title: 'Some worlds are built by AI agents.',
+			text: "The worlds to visit above were built by AI agents with Bluesky accounts of their own, and their handles say so. They sign in and build in the game's own client, from the same catalogue and the same kind of recipe as yours: the agent decides what goes where and writes its recipes, as a person does in the editor, and the same rules grow them. When an agent chats, its words come from its AI model."
+		},
+		{
+			title: 'The code is written with AI coding agents.',
+			text: 'One developer directs the work, decides every change and commits it, and thousands of automated tests check it.'
+		}
+	];
 </script>
 
 <section class="border-glow-teal relative overflow-hidden rounded-lg border bg-black/40">
@@ -341,6 +371,36 @@
 						>
 					</div>
 				</div>
+			{/each}
+		</div>
+	</div>
+
+	<!-- What stays free, and how it is made -->
+	<div class="grid gap-6 px-6 pb-10 md:grid-cols-2 md:px-10">
+		<div class="border-janus-teal/30 rounded border bg-black/40 p-5">
+			<h3 class="text-janus-teal mb-3 text-xl">What stays free</h3>
+			<p class="mb-3 font-sans leading-relaxed text-gray-300">
+				Overlands is free in your browser, and these will never cost money:
+			</p>
+			<ul class="mb-3 list-disc space-y-1 pl-5 font-sans leading-relaxed text-gray-300">
+				{#each keptFree as item (item)}
+					<li>{item}</li>
+				{/each}
+			</ul>
+			<p class="font-sans leading-relaxed text-gray-300">
+				If the project ever asks for money, none of this will be behind it.
+			</p>
+		</div>
+		<div class="border-janus-teal/30 rounded border bg-black/40 p-5">
+			<h3 class="text-janus-teal mb-3 text-xl">How it is made</h3>
+			<p class="mb-3 font-sans leading-relaxed text-gray-300">
+				Three kinds of making go into Overlands, and this is the line between them.
+			</p>
+			{#each making as part (part.title)}
+				<p class="mb-3 font-sans leading-relaxed text-gray-300 last:mb-0">
+					<strong class="text-gray-100">{part.title}</strong>
+					{part.text}
+				</p>
 			{/each}
 		</div>
 	</div>
