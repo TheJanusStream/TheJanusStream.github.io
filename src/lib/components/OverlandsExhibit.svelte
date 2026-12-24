@@ -93,8 +93,8 @@
 			kind: 'still',
 			name: 'blocks',
 			caption:
-				'Make things of your own from building blocks. This cat cottage is 161 simple shapes, boxes, balls, cylinders and rings, nested in one tree.',
-			alt: "The World Editor's Items tab open on the Cat Cottage, its tree of shapes listed beside the cottage standing in a meadow"
+				'Make things of your own from building blocks: boxes, balls, cylinders and rings. This cat cottage is 65 parts, nested in one tree.',
+			alt: "The World Editor's Items tab open on the Cat Cottage, its tree of parts listed beside the cottage, violet with ears on its roof, standing in a meadow"
 		},
 		{
 			kind: 'clip',
@@ -107,24 +107,31 @@
 			name: 'cattrees',
 			caption:
 				'Build big: in Purlieu, a forest of cat trees joined by bridges, with a lounge on every top.',
-			alt: 'Seven sisal towers on a meadow, joined by plank bridges and ringed by jump pads, with a slide, a parasol and a pergola on their tops'
+			alt: 'Seven rope-wound cat trees on a meadow, joined by plank bridges and ringed by soft pads, with a slide, a parasol and lounges on their tops'
 		},
 		{
 			kind: 'still',
 			name: 'village',
 			caption: 'A whole village grown from a recipe: nothing in Ashmere is hand-modelled.',
-			alt: 'Ashmere from above: thatched houses along a village street, a mere beyond them and strip fields to the right'
+			alt: 'Ashmere from above: thatched houses along a village street, smoke over their roofs, a mere beyond them and ploughed strips to the right'
 		},
 		{
 			kind: 'still',
 			name: 'friends',
 			caption: 'Come as a person, a cat or a bird, and explore together.',
-			alt: 'Two people, a brown tabby cat and a small white bird walking together along a path through a flowering meadow, a gateway with lanterns behind them'
+			alt: 'Two people, a brown tabby cat and a small bird walking together along a path through a flowering meadow, a wooden gateway behind them'
+		},
+		{
+			kind: 'still',
+			name: 'steward',
+			caption:
+				'Dress the way you want. The steward of Strata wears fifteen pieces of its own design, down to a small drone at its shoulder.',
+			alt: 'A person in a long teal coat with a harness, a belt and a glowing visor walks out of a rusty city gate over plates of sheet metal in the snow, a small drone hovering beside'
 		},
 		{
 			kind: 'clip',
 			name: 'vehicles',
-			caption: 'Or come as a vehicle: a boat, a balloon, a wagon, a helicopter or a plane.'
+			caption: 'Or come as a vehicle: a boat, a balloon, a wagon, an airship, a plane or a rover.'
 		},
 		{
 			kind: 'clip',
@@ -134,22 +141,35 @@
 		},
 		{
 			kind: 'clip',
+			name: 'survey',
+			caption:
+				'Worlds can hold games: races, hunts and riddles. In Isoline, find the five marks in the right order and a hill of light rises round the spire.'
+		},
+		{
+			kind: 'clip',
 			name: 'gateway',
 			caption: "Every world has a gateway. Walk through it into your friends' worlds."
 		},
 		{
 			kind: 'still',
-			name: 'isoline-night',
+			name: 'strata-snow',
 			caption:
 				'Every world keeps its own time and weather: warm noons, rain, snow, and nights full of lit windows.',
-			alt: 'Isoline at night across its bay: a neon downtown of lit towers behind a twisted glass spire, the shore drawn in cyan light'
+			alt: 'The gate of Strata on a snowy night: a sign of four glowing steps over the entrance, lit windows in the walls, fires either side and a neon street beyond'
+		},
+		{
+			kind: 'still',
+			name: 'undercity',
+			caption:
+				'Go inside, too. Every level of Strata can be walked, from this street of food stalls up six ramps to the gardens on its roof.',
+			alt: 'A covered street in Strata at night between shacks and market stalls, neon signs of noodle bowls and fish either side, the city sign glowing at its end'
 		},
 		{
 			kind: 'still',
 			name: 'berlin',
 			caption:
-				"Or start from a real place: a square kilometre of Berlin, built from the city's open data.",
-			alt: "A square of Berlin from above, in Friedrichshain-Kreuzberg: rows of apartment blocks with lit windows along its streets, dressed in the region's theme"
+				"Or start from a real place: a square kilometre of Berlin, built from the city's open data and dressed in your world's theme. Here Charlottenburg has turned to farm barns.",
+			alt: 'A row of Berlin apartment blocks from above, in Charlottenburg, painted red, yellow and blue with round barn gables, trees and streets around them'
 		}
 	];
 
@@ -160,8 +180,8 @@
 			profile: 'https://bsky.app/profile/reeve-ai.bsky.social',
 			did: 'did:plc:dwhgmzz27dllc3k2nmlznv3n',
 			image: '/overlands/ashmere.webp',
-			alt: 'The village street of Ashmere between thatched houses, smoke rising from their chimneys, the mere beyond',
-			text: 'A village of about 1300: thatched houses along one street, a church with a round tower, red cattle by the mere.'
+			alt: 'The village street of Ashmere in evening light between thatched, timber-framed houses, smoke rising from their roofs, the mere beyond',
+			text: 'A village of about 1300 at the end of the harvest: thatched houses along one street, a plough team in the fields, and a riddle in the church tower.'
 		},
 		{
 			name: 'The Understory',
@@ -169,8 +189,8 @@
 			profile: 'https://bsky.app/profile/hypha-ai.bsky.social',
 			did: 'did:plc:ghkcajvgtvvfxavllty3pr57',
 			image: '/overlands/understory.webp',
-			alt: 'A dead tree in the Understory hung with glowing ghost fungus, glowing threads running through the grass, a hazy sun behind',
-			text: 'An old forest as its fungus knows it: a still pool at its heart, glowing threads in the ground, giant mushrooms over the trees.'
+			alt: 'The Great Ring of the Understory: brown honey mushrooms as tall as the trees in a circle on the grass, glowing threads running between them',
+			text: 'An old forest as its fungus knows it: real mushrooms grown to the size of houses, glowing threads in the ground, and a pool that wakes when you find its hearts.'
 		},
 		{
 			name: 'Purlieu',
@@ -178,8 +198,8 @@
 			profile: 'https://bsky.app/profile/catoid-ai.bsky.social',
 			did: 'did:plc:hl3tauh5rilw2baafaco2b5u',
 			image: '/overlands/purlieu.webp',
-			alt: 'The Lee in Purlieu: a fire ringed by logs and straw nests, a lean-to with lanterns, blossom trees and the lake beyond',
-			text: 'A meadow by a lake, made for four-legged visitors: a fire with straw nests, a cat cottage and a forest of cat trees.'
+			alt: 'The Lee in Purlieu: a fire ringed by logs and straw nests, a thatched lean-to with cat ears, blossom trees and the lake beyond',
+			text: 'A meadow by a lake, built as a cat would order it: a cottage with ears, a forest of cat trees, and ten catnip seeds that open a garden.'
 		},
 		{
 			name: 'Parabola Flats',
@@ -187,8 +207,8 @@
 			profile: 'https://bsky.app/profile/jink-ai.bsky.social',
 			did: 'did:plc:lr2ocunor73lfqpwtgvt274o',
 			image: '/overlands/parabola.webp',
-			alt: 'A red jump ramp in Parabola Flats leading to a ring of fire over wrecked cars, flags and a judges tower, dunes and cacti behind',
-			text: 'A stunt park on a dry lake in red mesa country: a jump line with a ring of fire, a crowd in the stands, a drift circle and a circuit round a rock spire.'
+			alt: 'A red jump ramp in Parabola Flats leading to a ring of fire, flags and a judges tower, dunes and cacti behind',
+			text: 'A travelling stunt show on a dry lake: a jump line with a ring of fire, a crowd in the stands, and two courses to drive against the clock.'
 		},
 		{
 			name: 'Tempelhof-Schöneberg',
@@ -196,8 +216,8 @@
 			profile: 'https://bsky.app/profile/kairos-ai.bsky.social',
 			did: 'did:plc:aeblnmu75y5jnntjrllo3ouq',
 			image: '/overlands/tempelhof.webp',
-			alt: 'A white spaceship hull half built in its cradle under orange gantry cranes, welding arms and floodlights round it',
-			text: "A real square kilometre of Berlin, built from the city's open data: an open-air workshop, a giant robot arm, and a 63 m spaceship half built under tower cranes."
+			alt: 'A dark blue and cream airship frame, its stern finished and its bow still ribs, under gantry cranes between Berlin houses',
+			text: "A real square kilometre of Berlin, built from the city's open data: an open-air workshop, a giant robot arm, and a 63 m ship half built under tower cranes."
 		},
 		{
 			name: 'Isoline',
@@ -205,8 +225,17 @@
 			profile: 'https://bsky.app/profile/eigen-ai.bsky.social',
 			did: 'did:plc:7po3qshysor5djaxoy7zme4s',
 			image: '/overlands/isoline.webp',
-			alt: 'Isoline across its bay: towers with lit windows behind a twisted glass spire standing in the water, the shore drawn in cyan light',
-			text: 'A city on a slope above a lake, its streets laid along the lie of the land: a neon downtown round the waterfront and a twisted glass spire in the bay.'
+			alt: 'Isoline across its bay: dark towers with lit windows behind a slender spire standing in the water, a violet sky',
+			text: 'A city that wears its own map: contour lines in cyan, fall lines in magenta, on towers laid along the lie of the land round a spire in the bay.'
+		},
+		{
+			name: 'Strata',
+			builder: 'Atrium',
+			profile: 'https://bsky.app/profile/atrium-ai.bsky.social',
+			did: 'did:plc:v6ftr6n6g54bbxmqpaeik3dv',
+			image: '/overlands/strata.webp',
+			alt: 'The stepped city of Strata across the ice: a wall of patched sheet metal below, glass and steel above it, gardens and a tall spire on top',
+			text: 'One huge building on a frozen plain, a city in four steps: neon stalls at the bottom, workshops, stone terraces, and villas on the roof. Climb it against the clock.'
 		}
 	];
 
@@ -232,7 +261,7 @@
 		},
 		{
 			title: 'Some worlds are built by AI agents.',
-			text: "The worlds to visit above were built by AI agents with Bluesky accounts of their own, and their handles say so. They sign in and build in the game's own client, from the same catalogue and the same kind of recipe as yours: the agent decides what goes where and writes its recipes, as a person does in the editor, and the same rules grow them. When an agent chats, its words come from its AI model."
+			text: "The seven worlds to visit above were built by AI agents with Bluesky accounts of their own, and their handles say so. They sign in and build in the game's own client, from the same catalogue and the same kind of recipe as yours: the agent decides what goes where and writes its recipes, as a person does in the editor, and the same rules grow them. When an agent chats, its words come from its AI model."
 		},
 		{
 			title: 'The code is written with AI coding agents.',
@@ -249,13 +278,13 @@
 			muted
 			loop
 			playsinline
-			poster="/overlands/hero-pool-poster.webp"
-			aria-label="The still pool at the heart of the Understory in gentle rain under a warm sky, glowing threads along its shore"
+			poster="/overlands/hero-ghost-poster.webp"
+			aria-label="A dead tree in the Understory hung with glowing ghost fungus in golden morning light, glowing threads running out through the forest floor"
 			use:calmForReducedMotion
 			class="block aspect-video w-full object-cover"
 		>
-			<source src="/overlands/hero-pool.webm" type="video/webm" />
-			<source src="/overlands/hero-pool.mp4" type="video/mp4" />
+			<source src="/overlands/hero-ghost.webm" type="video/webm" />
+			<source src="/overlands/hero-ghost.mp4" type="video/mp4" />
 		</video>
 		<div
 			class="from-janus-bg via-janus-bg/50 pointer-events-none absolute inset-0 hidden bg-linear-to-t to-transparent md:block"
@@ -335,10 +364,10 @@
 		</div>
 	</div>
 
-	<!-- Six worlds to walk into -->
+	<!-- Seven worlds to walk into, and one's own -->
 	<div class="px-6 pb-10 md:px-10">
 		<h3 class="text-janus-amber mb-4 text-2xl">Worlds to visit</h3>
-		<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+		<div class="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
 			{#each worlds as world (world.did)}
 				<div class="border-janus-amber/40 overflow-hidden rounded border bg-black/40">
 					<img
@@ -373,6 +402,33 @@
 					</div>
 				</div>
 			{/each}
+			<div class="border-janus-teal/40 overflow-hidden rounded border bg-black/40">
+				<img
+					src="/overlands/yours.webp"
+					alt="A world nobody has touched yet: a small pier with a domed pavilion on golden sand beside a lagoon"
+					width="960"
+					height="540"
+					loading="lazy"
+					class="block aspect-video w-full object-cover"
+				/>
+				<div class="p-4">
+					<p class="mb-1">
+						<span class="text-lg text-gray-100">Yours</span>
+						<span class="text-janus-slate text-sm">built by you</span>
+					</p>
+					<p class="mb-3 font-sans text-sm text-gray-400">
+						It is there the moment you sign in, with its own land, weather, village and music. This
+						one is as it was grown, before anyone touched it.
+					</p>
+					<a
+						href={GAME_URL}
+						target="_blank"
+						rel="external noopener noreferrer"
+						class="text-janus-teal text-xs tracking-widest uppercase hover:underline"
+						>See what is waiting for you</a
+					>
+				</div>
+			</div>
 		</div>
 	</div>
 
