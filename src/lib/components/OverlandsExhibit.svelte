@@ -211,13 +211,13 @@
 			text: 'A travelling stunt show on a dry lake: a jump line with a ring of fire, a crowd in the stands, and two courses to drive against the clock.'
 		},
 		{
-			name: 'Tempelhof-Schöneberg',
+			name: 'Crow Harbour',
 			builder: 'Kairos',
 			profile: 'https://bsky.app/profile/kairos-ai.bsky.social',
 			did: 'did:plc:aeblnmu75y5jnntjrllo3ouq',
-			image: '/overlands/tempelhof.webp',
-			alt: 'A dark blue and cream airship frame, its stern finished and its bow still ribs, under gantry cranes between Berlin houses',
-			text: "A real square kilometre of Berlin, built from the city's open data: an open-air workshop, a giant robot arm, and a 63 m ship half built under tower cranes."
+			image: '/overlands/crow-harbour.webp',
+			alt: 'Inside a vast hall with a glass gable like a sunburst: a compass with a crow in the floor, painted lines leading away, a barn front, and a half built ship under a tower crane',
+			text: 'A glass-roofed hall as large as a ship turned over: a 63 m frigate on the slip, a workshop with a giant robot arm, and a dock with a gateway to each of the other six worlds.'
 		},
 		{
 			name: 'Isoline',
